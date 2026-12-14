@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MECHTOOLS 360</title>
+<meta name="claude:search" content="MECHTOOLS 360 is a set of live mechanical engineering calculators in one page: beam bending, shaft torsion, machining speeds and feeds, bolt torque, bearing life, gear trains, thermal expansion, uptime and OEE, a unit converter and a materials table. Built for students, designers, manufacturing and maintenance engineers. Styled like an engineering drawing sheet.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="20" cy="20" r="16"/><path d="M20 4v6M20 30v6M4 20h6M30 20h6"/><path d="M20 20l8-8" stroke="var(--acc)" stroke-width="3.5"/></svg>MECHTOOLS 360</div>
+<h1>Engineering calculators that show their formulas.</h1>
+<p class="lede">One bench for students, designers, manufacturing and maintenance engineers. Pick a tool, change a number, read the answer.</p>
+<div class="chips" id="chips" role="group" aria-label="Filter tools by role"></div>
+</header>
+<div class="layout">
+<nav id="nav" aria-label="Tools"></nav>
+<main><section class="panel" id="panel" aria-live="polite"></section></main>
+</div>
+<footer>Results are estimates for learning and early design. Check them against the governing standard and supplier data before you build or buy anything.</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
